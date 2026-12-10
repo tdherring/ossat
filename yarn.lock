@@ -13,15 +13,15 @@
   integrity sha512-U4+70Pc5ZS9osnCBCE5Jha/ciHM+Yp+CNMNC/7HvYbNRk1Ldd+f7qO65W5qfhu/TCv+/ozljlXXe9Nj8419DMA==
 
 "@apollo/client@^4.2.10":
-  version "4.3.9"
-  resolved "https://registry.yarnpkg.com/@apollo/client/-/client-4.3.9.tgz#d774279c528b3a9ef2b5ea309ba716bceac17be6"
-  integrity sha512-frItgRgkvKsnoxU+U8aaiZgDw3VNIlkVuGZRfcZ3Qm0pxcmWuTYNWvZhRjoe9HZC0r5pEtHyo2OILHydRqwGzQ==
+  version "4.3.10"
+  resolved "https://registry.yarnpkg.com/@apollo/client/-/client-4.3.10.tgz#d3920eb2c2a77201be8d3333816666b5f21f0c54"
+  integrity sha512-+PjwQSZTcvmRprmTG99nANujWLuESrQzoSyWFZFOKCDA0sxR0rzv7Eps+mFDgwTP0u8pzJv8yEE7Wc0iJ/iZmg==
   dependencies:
     "@graphql-typed-document-node/core" "^3.1.1"
     "@wry/caches" "^1.0.0"
     "@wry/equality" "^0.5.6"
     "@wry/trie" "^0.5.0"
-    graphql-tag "^2.12.6"
+    graphql-tag "^2.13.0"
     optimism "^0.18.0"
     tslib "^2.3.0"
 
@@ -1468,10 +1468,10 @@ graceful-fs@^4.2.4:
   resolved "https://registry.yarnpkg.com/graceful-fs/-/graceful-fs-4.2.12.tgz#7f6162dee07bc600281cea1b038e5f7cf215a6c2"
   integrity sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==
 
-graphql-tag@^2.12.6:
-  version "2.12.7"
-  resolved "https://registry.yarnpkg.com/graphql-tag/-/graphql-tag-2.12.7.tgz#4c82de0af91679b1940f149819fc8351801ed130"
-  integrity sha512-xnE/NFzy+0eIesvAsREJZ284zTl/wYuBAvpsFSDhRGRdRHdnE90M21Q3xAWyYInb0J756c6x0pIQ62+vtvOs1Q==
+graphql-tag@^2.13.0:
+  version "2.13.0"
+  resolved "https://registry.yarnpkg.com/graphql-tag/-/graphql-tag-2.13.0.tgz#7f6c8646ae9585f12160ccff03da9238ae928f03"
+  integrity sha512-8M0RhYj4TYS3K5e1TfplDa5x4MEHf0/RbXYfG/Y9ltWtaMr6OxFaaAZoEV8sdUadaQMkV9ACEmmLSnxTA8DAPw==
   dependencies:
     tslib "^2.1.0"
 
