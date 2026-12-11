@@ -13,9 +13,9 @@
   integrity sha512-U4+70Pc5ZS9osnCBCE5Jha/ciHM+Yp+CNMNC/7HvYbNRk1Ldd+f7qO65W5qfhu/TCv+/ozljlXXe9Nj8419DMA==
 
 "@apollo/client@^4.2.10":
-  version "4.3.10"
-  resolved "https://registry.yarnpkg.com/@apollo/client/-/client-4.3.10.tgz#d3920eb2c2a77201be8d3333816666b5f21f0c54"
-  integrity sha512-+PjwQSZTcvmRprmTG99nANujWLuESrQzoSyWFZFOKCDA0sxR0rzv7Eps+mFDgwTP0u8pzJv8yEE7Wc0iJ/iZmg==
+  version "4.3.11"
+  resolved "https://registry.yarnpkg.com/@apollo/client/-/client-4.3.11.tgz#4a59bd4188a264e1170056e7736f27481d9f4dce"
+  integrity sha512-+3zqBQ9/AHvz+SxvAuo2LmzpsCCbHdWlqP58zicdI/W0vIM2cvvHnZnEaazEMte/0v/h0Vcvhigf0MjnnV3r2g==
   dependencies:
     "@graphql-typed-document-node/core" "^3.1.1"
     "@wry/caches" "^1.0.0"
