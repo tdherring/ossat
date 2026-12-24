@@ -1911,10 +1911,10 @@ qified@^0.10.1:
   dependencies:
     hookified "^2.1.1"
 
-react-chartjs-2@^5.3.1:
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/react-chartjs-2/-/react-chartjs-2-5.3.1.tgz#2b29995ce8b07f5c95c6ea3696838569e88453aa"
-  integrity sha512-h5IPXKg9EXpjoBzUfyWJvllMjG2mQ4EiuHQFhms/AjUm0XSZHhyRy2xVmLXHKrtcdrPO4mnGqRtYoD0vp95A0A==
+react-chartjs-2@^6.0.0:
+  version "6.0.2"
+  resolved "https://registry.yarnpkg.com/react-chartjs-2/-/react-chartjs-2-6.0.2.tgz#bc02f9caf3dc8af1ef326d02b0073e2e3560e98e"
+  integrity sha512-kxOKK37g5vgnkNe5lVwiRAVz5c1bs4uM8uYKy2FcaEYpN9wDktzFmdprd1ITmQmK++YFpB7IrWXjhVfMSSXfYA==
 
 react-cookie@^8.0.1:
   version "8.1.2"
